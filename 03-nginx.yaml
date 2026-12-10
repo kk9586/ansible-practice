@@ -1,5 +1,6 @@
 - name: install nginx
   hosts: web
+  become: yes        #giving root previleges to server
   tasks:
    - name: install nginx
      ansible.builtin.package:    #heterogeneous module that can work for all distributions like red hat, unix, ubuntu
