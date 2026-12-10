@@ -3,5 +3,5 @@
   tasks:
   - name: install nginx
     ansible.builtin.package:    #heterogeneous module that can work for all distributions like red hat, unix, ubuntu
-    - name: nginx
+      name: nginx
       state: present
