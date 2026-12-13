@@ -6,11 +6,10 @@
     ansible.builtin.dnf:
       name: nginx
       state: present
-    when: ansible_os_family == 'redhat'
+    when: ansible_os_family == "redhat"
 
   - name: install nginx if it is ubuntu
     ansible.builtin.apt:
       name: nginx
       state: present
-    when: ansible_os_family == 'debian'
-          
+    when: ansible_os_family == "debian"
