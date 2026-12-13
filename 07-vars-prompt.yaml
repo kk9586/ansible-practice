@@ -1,0 +1,13 @@
+- name: variables from prompt
+  hosts: web
+  vars_prompt:
+  - name: COURSE
+    prompt: please enter the course name
+  - nmae: DURATION
+    prompt: please enter the course DURATION
+  - name: TRAINER
+    prompt: please enter the trainer name
+  tasks:
+  - name: print the couser information
+    ansible.builtin.debug:
+      msg: "Hi, iam learning {{COURSE}} duration is : {{DURATION}} and the trainer is {{TRAINER}}"      
