@@ -1,0 +1,11 @@
+- name: print multiple packages using loops
+  hosts: local
+  connection: local
+  tasks:
+  - name: install multiple packages using loops
+    ansible.builtin.package:
+     name: {{item}}
+     state: present
+  loop:
+  - nginx
+  - postfix   
