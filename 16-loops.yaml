@@ -4,7 +4,7 @@
   tasks:
   - name: print the names
     ansible.builtin.debug:
-    name: "hello {{item}}"
+      msg: "hello {{item}}"
 
     loop:
     - kotesh
