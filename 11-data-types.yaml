@@ -1,0 +1,20 @@
+- name: print data types
+  hosts: web
+  vars:
+   COURSE: "devops with aws"
+   DURATION: 120
+   topics:
+   - Linux
+   - git
+   - ansible
+   - terraform
+   - docker
+   live= True
+   tools:
+     ci: jenkins
+     cm: ansible
+     cloud: s3
+  tasks:
+  - name: print the course information 
+    ansible.builtin.debug:
+      msg: "Hi, I am learning {{COURSE}} duration is {{DURATION}}, topics are {{topics}} and tools are {{tools}} with {{Live}}"   
