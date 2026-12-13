@@ -2,7 +2,7 @@
   hosts: web
   become: yes
   tasks:
-  - name: check user is exists or not
-    ansible.builtin.command: id expense
-    Registers: USER 
+  -name: check user is exists or not
+   ansible.builtin.command: id expense
+   Registers: USER 
 
