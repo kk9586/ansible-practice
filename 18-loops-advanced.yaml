@@ -5,8 +5,8 @@
   - name: install multiple packages using loops
     ansible.builtin.package:
       name: "{{item.name}}"
-      state: {{item.present}}
+      state: "{{item.state}}"
     loop:
-    - {name: "nginx" state:"present"}
+    - {name: "nginx" state: "present"}
     - {name: "postfix" state: "absent"}
     - {name: "mysql" state: "present"}    
