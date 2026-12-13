@@ -6,4 +6,9 @@
   - name: check user is exists or not
     ansible.builtin.command: id expense
     register: USER 
+    ignore_errors: True
+
+  - name: print user information
+    ansible.builtin.debug:
+      msg: "user info {{USER}}"  
 
