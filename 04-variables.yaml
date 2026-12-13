@@ -1,7 +1,7 @@
 - name: print the variables
   hosts: web
   vars:
-   COURSE: "devops with aws"
+   COURSE: "devops with aws"     #this variables are play level variables
    DURATION: "120HRS"
    TRAINER: "SHIVAKUMAR REDDY M"
   tasks:
