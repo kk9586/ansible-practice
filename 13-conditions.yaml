@@ -3,7 +3,7 @@
   become: yes
 
   tasks:
-   - name: check user is exists or not
-     ansible.builtin.command: id expense
-     register: USER 
+  - name: check user is exists or not
+    ansible.builtin.command: id expense
+    register: USER 
 
