@@ -4,3 +4,6 @@
   - name: print the facts
     ansible.builtin.debug:
       msg: "facts are: {{ansible_facts}}"
+
+
+      #by default ansible facts are available in ansible the reference variable is {{ansible_facts}}

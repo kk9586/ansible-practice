@@ -1,0 +1,16 @@
+- name: install nginx
+  hosts: web
+  become: yes
+  tasks:
+  - name: install nginx if it is redhat
+    ansible.builtin.dnf:
+      name: nginx
+      state: present
+    when: ansible_os_family == 'redhat'
+
+  - name: install nginx if it is ubuntu
+    ansible.builtin.apt:
+      name: nginx
+      state: present
+    when: ansible_os_family == 'debian'
+          
