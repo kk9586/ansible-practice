@@ -6,6 +6,6 @@
     ansible.builtin.package:
       name: "{{item}}"
       state: present
-  loop:
-  - nginx
-  - postfix   
+    loop:
+    - nginx
+    - postfix   
