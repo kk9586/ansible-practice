@@ -1,8 +1,9 @@
 - name: create user
   hosts: web
   become: yes
+  
   tasks:
   - name: check user is exists or not
     ansible.builtin.command: id expense
-      Registers: USER 
+    Registers: USER 
 
