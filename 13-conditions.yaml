@@ -1,4 +1,4 @@
-- name: check user is exists or not
+- name: create user
   hosts: local
   connection: local
   tasks:
