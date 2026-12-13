@@ -9,7 +9,7 @@
    - ansible
    - terraform
    - docker
-   live: True
+   live: true
    tools:
      ci: jenkins
      cm: ansible
@@ -17,4 +17,4 @@
   tasks:
   - name: print the course information 
     ansible.builtin.debug:
-      msg: "Hi, I am learning {{COURSE}} duration is {{DURATION}}, topics are {{topics}} and tools are {{tools}} with {{Live}}"   
+      msg: "Hi, I am learning {{COURSE}} duration is {{DURATION}}, topics are {{topics}} and tools are {{tools}} with live: {{Live}}"   
