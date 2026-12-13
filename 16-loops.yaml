@@ -1,11 +1,13 @@
-- name: print multiple packages using loops
+- name: loops demo
   hosts: local
   connection: local
   tasks:
-  - name: install multiple packages using loops
-    ansible.builtin.package:
-      name: "{{item}}"
-      state: present
+  - name: print the names
+    ansible.builtin.debug:
+    name: "hello {{item}}"
+
     loop:
-    - nginx
-    - postfix   
+    - kotesh
+    - mahesh
+    - raheem
+    - robert
