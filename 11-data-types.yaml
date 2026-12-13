@@ -9,7 +9,7 @@
    - ansible
    - terraform
    - docker
-   live= True
+   live: True
    tools:
      ci: jenkins
      cm: ansible
