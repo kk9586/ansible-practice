@@ -2,7 +2,7 @@
   hosts: local
   connection: local
   tasks:
-  - name: check user is exists or not
+  -name: check user is exists or not
     ansible.builtin.command: id expense
     Registers: USER 
 
