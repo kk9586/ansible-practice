@@ -1,0 +1,13 @@
+- name: print the variables
+  hosts: web
+  vars:
+   COURSE: "devops with aws"
+   DURATION: "120HRS"
+   TRAINER: "SHIVAKUMAR REDDY M"
+  tasks:
+  - name: print the course information
+    vars:
+      COURSE: "ansible"
+    ansible.builtin.debug:
+      msg: "Hi, I am learning {{COURSE}} duration is : {{DURATION}} and trainer is {{TRAINER}}"   
+     
