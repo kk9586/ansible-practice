@@ -1,0 +1,9 @@
+- name: check user is exists or not
+  hosts: local
+  connection: local
+  tasks:
+  - name: check user is exists or not
+    ansible.builtin.command: id expense
+    Registers: user
+
+    
