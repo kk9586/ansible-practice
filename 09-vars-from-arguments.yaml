@@ -4,3 +4,12 @@
   - name: print the course information
     ansible.builtin.debug:
      msg: "Hi, hello {{name}}, Good {{greeting}}" 
+
+
+
+
+  # ansible-playbook -i inventory.ini -b -e ansible_user=ec2-user -e ansible_password=DevOps321 
+  # 09-vars-from-arguments.yaml "name=kotesh greeting=morning"
+
+  #arguments means we have to pass variable values through command line
+   
