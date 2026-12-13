@@ -1,6 +1,7 @@
 - name: install nginx
-  hosts: web
-  become: yes
+  hosts: local
+  connection: local
+  #become: yes
   tasks:
   - name: install nginx if it is redhat
     ansible.builtin.dnf:
