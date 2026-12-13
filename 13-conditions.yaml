@@ -5,5 +5,5 @@
   tasks:
    - name: check user is exists or not
      ansible.builtin.command: id expense
-     Registers: USER 
+     register: USER 
 
