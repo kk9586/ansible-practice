@@ -16,9 +16,9 @@
     ansible.builtin.debug:
       msg: "hello {{ name1 | default('kotesh') }}"  
 
-  - name: convert map to list
+  - name: print max and min values from given list
     vars:
      number: [1 2 3 4 5 6 7 8 9]
-     ansible.builtin.debug:
-       msg: "min : {{ number | min }} , max : {{ number | max }}"
+    ansible.builtin.debug:
+      msg: "min : {{ number | min }} , max : {{ number | max }}"
            
