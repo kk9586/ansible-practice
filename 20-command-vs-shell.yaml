@@ -1,0 +1,10 @@
+-name: learning command vs shell modules in ansible
+ hosts: local
+ connection: local
+ tasks:
+ - name: about command
+   ansible.builtin.command: ls -ltr > /tmp/open.txt
+
+
+ - name: about shell
+   ansible.builtin.shell: ls -ltr > /tmp/open.txt  
