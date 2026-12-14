@@ -14,4 +14,4 @@
 
   - name: print the default variable
     ansible.builtin.debug:
-      msg: "hello {{ name1 | default(kotesh) }}"    
+      msg: "hello {{ name1 | default('kotesh') }}"    
