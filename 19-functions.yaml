@@ -1,8 +1,10 @@
 - name: functions practice
   hosts: local
   connection: local
+  vars:
+   name: kotesh
   tasks:
   - name: print the functions
     ansible.builtin.debug:
-      msg: "{{ansible | upper}}"
+      msg: "{{ name | upper}}"
     
