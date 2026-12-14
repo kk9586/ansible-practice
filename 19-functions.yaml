@@ -2,9 +2,12 @@
   hosts: local
   connection: local
   vars:
-   name: kotesh
+   name: KoTeSh
   tasks:
-  - name: print the functions
+  - name: print the name in upper case
     ansible.builtin.debug:
       msg: "{{ name | upper}}"
-    
+
+  - name: print the name in lower case
+    ansible.builtin.debug:
+    msg: "{{ name | lower }}"  
