@@ -11,3 +11,7 @@
   - name: print the name in lower case
     ansible.builtin.debug:
       msg: "{{ name | lower }}"  
+
+  - name: print the default variable
+    ansible.builtin.debug:
+      msg: "hello {{ name1 | default(kotesh) }}"    
