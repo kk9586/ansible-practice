@@ -4,6 +4,7 @@
   tasks:
   - name: about command
     ansible.builtin.command: ls -ltr > /tmp/open.txt
+    ignore_errors: True
 
 
   - name: about shell
