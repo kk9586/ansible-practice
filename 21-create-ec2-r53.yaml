@@ -9,6 +9,7 @@
    - mysql
    - backend
    - frontend
+   zone: kkdevops.online
 
   tasks:
   - name: create ec2-instances
@@ -21,3 +22,16 @@
       image_id: "{{ami_id}}"
     loop: "{{instances}}"
     register: ec2_instances 
+
+  - name: print the information of ec2-instances
+    ansible.builtin.debug:
+      msg: "{{ec2_instances}}"
+
+  # - name: create route53 records for private IP address
+  #   amazon.aws.route53: 
+  #   state: present
+  #   zone: 
+  #   record:
+  #   type: A
+  #   ttl: 1
+  #   value: 
