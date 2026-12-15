@@ -29,8 +29,8 @@
   - name: create route53 records for private IP address
     amazon.aws.route53: 
       state: present
-      zone: "{{item.item}} . {{zone_name}}"
-      record:
+      zone: "{{zone_name}}"
+      record: "{{item.item}}.{{zone_name}}"
       type: A
       ttl: 1
       value: "{{item.instances[0].private_ip_address}}"
