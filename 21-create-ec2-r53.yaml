@@ -5,11 +5,12 @@
    subnet_id: subnet-0f9bdb08bbc96a876
    sg_group: sg-0bd03c96ea3d7be8b
    ami_id: ami-0055977a6e828a4f4
+   zone_name: kkdevops.online
    instances:
    - mysql
    - backend
    - frontend
-   zone_name: kkdevops.online
+   
 
   tasks:
   - name: create ec2-instances
