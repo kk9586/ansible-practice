@@ -1,7 +1,6 @@
 - name: create ec2-instances and r53 records
   hosts: local
   connection: local
-  become: yes
   vars:
    subnet_id: subnet-0f9bdb08bbc96a876
    sg_group: sg-0bd03c96ea3d7be8b
