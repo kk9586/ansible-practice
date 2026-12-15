@@ -29,11 +29,11 @@
 
   - name: create route53 records for private IP address
     amazon.aws.route53: 
-    state: present
-    zone: "{{item.item}} . {{zone}}"
-    record:
-    type: A
-    ttl: 1
-    value: "{{item.instances[0].private_ip_address}}"
-    wait: true
+      state: present
+      zone: "{{item.item}} . {{zone}}"
+      record:
+      ype: A
+      ttl: 1
+      value: "{{item.instances[0].private_ip_address}}"
+      wait: true
     loop: {{ec2_instances.results}}
