@@ -9,7 +9,7 @@
    - mysql
    - backend
    - frontend
-   zone: kkdevops.online
+   zone_name: kkdevops.online
 
   tasks:
   - name: create ec2-instances
@@ -30,7 +30,7 @@
   - name: create route53 records for private IP address
     amazon.aws.route53: 
       state: present
-      zone: "{{item.item}} . {{zone}}"
+      zone: "{{item.item}} . {{zone_name}}"
       record:
       type: A
       ttl: 1
